@@ -1,0 +1,6 @@
+co\edu\escuelaing\eda\consumer\TransferenciaConsumer.class
+co\edu\escuelaing\eda\producer\TransferenciaProducer.class
+co\edu\escuelaing\eda\SetupUtil.class
+co\edu\escuelaing\eda\config\RedisConfig.class
+co\edu\escuelaing\eda\model\TransferenciaEvent.class
+co\edu\escuelaing\eda\RecoveryDemo.class
